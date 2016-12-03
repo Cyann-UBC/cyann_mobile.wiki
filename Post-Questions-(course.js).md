@@ -1,1 +1,1 @@
-https://github.com/Cyann-UBC/cyann_mobile/blob/master/screenshot/post_question.png
+![](https://github.com/Cyann-UBC/cyann_mobile/blob/master/screenshot/post_question.png)
