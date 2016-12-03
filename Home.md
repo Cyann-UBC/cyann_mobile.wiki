@@ -10,3 +10,5 @@ you can find the UI component breakdown for each view in the app here
 [Files in (components/course.js)](https://github.com/Cyann-UBC/cyann_mobile/wiki/File-Page-(course.js))
 
 [Profile in (components/course.js)](https://github.com/Cyann-UBC/cyann_mobile/wiki/Profile-(course.js))
+
+[View Question in (components/viewQuestion.js)](https://github.com/Cyann-UBC/cyann_mobile/wiki/View-Question-(viewQuestion.js))
