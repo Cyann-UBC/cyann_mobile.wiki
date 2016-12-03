@@ -1,4 +1,4 @@
-##Welcome to the cyann_mobile wiki!
+[Answer Question in (components/viewQuestion.js)](https://github.com/Cyann-UBC/cyann_mobile/wiki/Answer-Question-(viewQuestion.js))##Welcome to the cyann_mobile wiki!
 you can find the UI component breakdown for each view in the app here
 
 [Course Selection in (components/courseList.js)](https://github.com/Cyann-UBC/cyann_mobile/wiki/View-Question-(viewQuestion.js))
