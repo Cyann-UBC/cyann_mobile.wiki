@@ -1,7 +1,7 @@
 ##Welcome to the cyann_mobile wiki!
 you can find the UI component breakdown for each view in the app here
 
-[Course Selection in (components/courseList.js)]https://github.com/Cyann-UBC/cyann_mobile/wiki/Course-Selection-Page-(courseList.js))
+[Course Selection in (components/courseList.js)](https://github.com/Cyann-UBC/cyann_mobile/wiki/Course-Selection-Page-(courseList.js))
 
 [Course Main in (components/course.js)](https://github.com/Cyann-UBC/cyann_mobile/wiki/Course-Main-Page-(course.js))
 
